@@ -1,0 +1,653 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap');
+
+:root {
+    --cream: #f8f6f1;
+    --white: #ffffff;
+    --gold: #b49a72;
+    --brown: #5b5145;
+    --muted: #ddcebc;
+    --dark: #292720;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--dark);
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* NAVIGATION */
+
+
+
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    letter-spacing: 2px;
+    color: var(--brown);
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--brown);
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    padding: 80px 20px;
+    background:
+        linear-gradient(
+            rgba(30, 25, 20, 0.25),
+            rgba(30, 25, 20, 0.35)
+        ),
+        url('./welcome\ background.jpg')
+        center/cover no-repeat;
+}
+
+.hero-content {
+    color: white;
+    max-width: 850px;
+    animation: fadeIn 1.5s ease;
+}
+
+.top-line {
+    font-size: 11px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    margin-bottom: 35px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 8vw, 95px);
+    font-weight: 400;
+    line-height: 1.15;
+}
+
+.ampersand {
+    display: block;
+    font-size: 45px;
+    font-style: italic;
+    color: #e5d5b9;
+    margin: 12px 0;
+}
+
+.invitation-text {
+    margin-top: 30px;
+    font-size: 14px;
+    font-weight: 300;
+    letter-spacing: 1px;
+    line-height: 2;
+}
+
+.wedding-date {
+    margin: 35px 0;
+    font-size: 13px;
+    letter-spacing: 4px;
+}
+
+.invite-button {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.8);
+    padding: 15px 35px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    transition: 0.3s ease;
+}
+
+.invite-button:hover {
+    background: white;
+    color: var(--dark);
+}
+
+/* COUNTDOWN */
+
+.countdown-section {
+    padding: 100px 20px;
+    text-align: center;
+    background: var(--cream);
+}
+
+.section-label {
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: var(--gold);
+    text-transform: uppercase;
+}
+
+.countdown-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 5vw, 55px);
+    font-weight: 400;
+    margin: 20px 0 45px;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 55px;
+}
+
+.time-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.time-box span {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    color: var(--brown);
+}
+
+.time-box small {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--muted);
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: var(--muted);
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 20px 6%;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .hero {
+        min-height: 80vh;
+        padding: 60px 15px;
+    }
+
+    .top-line {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .invitation-text {
+        font-size: 12px;
+    }
+
+    .countdown-section {
+        padding: 75px 15px;
+    }
+
+    .countdown {
+        gap: 30px;
+    }
+
+    .time-box {
+        min-width: 65px;
+    }
+
+    .time-box span {
+        font-size: 35px;
+    }
+}
+
+
+.events-section {
+    padding: 90px 8%;
+    background-color: #EAE1D5;
+    text-align: center;
+}
+
+.section-heading {
+    max-width: 700px;
+    margin: 0 auto 45px;
+}
+
+.small-heading {
+    color: #A18464;
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 400;
+    color: #493A30;
+    margin: 15px 0;
+}
+
+.section-description {
+    color: #92785E;
+    font-size: 14px;
+}
+
+.events-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.event-card {
+    opacity: 1;
+    transform: none;
+    background: #F8F5F0;
+    padding: 35px 20px;
+    border: 1px solid #E2D7CA;
+    transition: 0.3s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+}
+
+.event-number {
+    color: #A18464;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.event-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 400;
+    color: #493A30;
+}
+
+.event-card p {
+    color: #92785E;
+    font-size: 13px;
+}
+
+.event-card:last-child {
+    grid-column: 1 / -1;
+    width: 50%;
+    justify-self: center;
+}
+
+.event-card:last-child h3 {
+    font-size: 38px;
+}
+
+@media (max-width: 650px) {
+    .events-container {
+        grid-template-columns: 1fr;
+    }
+
+    .event-card:last-child {
+        grid-column: auto;
+        width: 100%;
+    }
+}
+
+
+/* VENUE SECTION */
+
+.venue-section {
+    padding: 100px 20px;
+    background-color: #F8F5F0;
+    text-align: center;
+}
+
+.venue-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+.venue-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 400;
+    color: #493A30;
+    margin: 15px 0 40px;
+}
+
+.venue-card {
+    background-color: #EAE1D5;
+    padding: 55px 25px;
+    border: 1px solid #E2D7CA;
+}
+
+.venue-icon {
+    color: #A18464;
+    font-size: 25px;
+}
+
+.venue-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 400;
+    color: #493A30;
+    margin: 20px 0;
+}
+
+.venue-address {
+    color: #92785E;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+.location-button {
+    display: inline-block;
+    padding: 14px 28px;
+    border: 1px solid #92785E;
+    color: #493A30;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: 0.3s ease;
+}
+
+.location-button:hover {
+    background-color: #493A30;
+    color: #F8F5F0;
+}
+
+@media (max-width: 650px) {
+    .venue-section {
+        padding: 70px 20px;
+    }
+
+    .venue-section h2 {
+        font-size: 34px;
+    }
+}
+
+
+/* CLOSING SECTION */
+
+.closing-section {
+    padding: 110px 20px;
+    background-color: #EAE1D5;
+    text-align: center;
+}
+
+.closing-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.closing-small {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #A18464;
+    margin-bottom: 25px;
+}
+
+.closing-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 400;
+    color: #493A30;
+    line-height: 1.4;
+}
+
+.closing-content h2 span {
+    display: inline-block;
+    color: #A18464;
+    font-style: italic;
+    margin: 0 10px;
+}
+
+.closing-divider {
+    color: #A18464;
+    font-size: 24px;
+    margin: 25px 0;
+}
+
+.closing-message {
+    max-width: 500px;
+    margin: auto;
+    color: #766453;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.closing-invitation {
+    color: #92785E;
+    font-size: 13px;
+    margin-top: 25px;
+}
+
+.closing-love {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 19px;
+    color: #A18464;
+    margin-top: 40px;
+}
+
+.closing-family {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: #493A30;
+    margin-top: 8px;
+}
+
+@media (max-width: 650px) {
+    .closing-section {
+        padding: 80px 20px;
+    }
+
+    .closing-content h2 {
+        font-size: 34px;
+    }
+}
+
+
+/* OPENING SCREEN */
+
+.opening-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: #F8F5F0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    transition: opacity 1s ease, visibility 1s ease;
+}
+
+.opening-content {
+    max-width: 650px;
+    width: 100%;
+}
+
+.opening-subtitle {
+    color: #A18464;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+}
+
+.opening-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 55px;
+    font-weight: 400;
+    color: #493A30;
+    line-height: 1.4;
+}
+
+.opening-content h1 span {
+    display: block;
+    font-style: italic;
+    color: #A18464;
+    font-size: 35px;
+}
+
+.opening-divider {
+    color: #A18464;
+    font-size: 30px;
+    margin: 25px 0;
+}
+
+.opening-invite {
+    color: #92785E;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.opening-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 400;
+    color: #493A30;
+    margin: 20px 0 35px;
+}
+
+#openInvitation {
+    background: #493A30;
+    color: #F8F5F0;
+    border: 1px solid #493A30;
+    padding: 16px 32px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#openInvitation:hover {
+    background: transparent;
+    color: #493A30;
+}
+
+.opening-footer {
+    color: #A18464;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 40px;
+}
+
+/* HIDE MAIN INVITATION INITIALLY */
+
+.invitation-content {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 1s ease;
+}
+
+/* AFTER OPENING */
+
+body.invitation-open .opening-screen {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+body.invitation-open .invitation-content {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+    .opening-content h1 {
+        font-size: 38px;
+    }
+
+    .opening-content h1 span {
+        font-size: 28px;
+    }
+
+    .opening-subtitle {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+}
+
+
+/* Smooth scroll animations */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+.music-toggle {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 999;
+    background: #F8F5F0;
+    color: #493A30;
+    border: 1px solid #A18464;
+    padding: 12px 18px;
+    border-radius: 30px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    display: none;
+}
+
+body.invitation-open .music-toggle {
+    display: block;
+}
